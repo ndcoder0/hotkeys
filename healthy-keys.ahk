@@ -6,11 +6,9 @@ F11::Run "SnippingTool"
 
 ;,::RAlt
 ;.::Alt
-;z::Shift
-;<^>!z::z
-;<^>!c::.
-
-<^>!m::,
+;vkA5::Shift
+;<^>!-::.
+;<^>!m::,
 
 !q::¿
 >!q::@
